@@ -29,7 +29,7 @@ Then, follow these instructions. These should work from the command line on eith
 
     - You should see a file `Vagrantfile` and a directory `ansible`. `Vagrantfile` is essentially a description of the VM image we want to set up and `ansible` contains the Ansible instructions for how to set up the software and configuration of that image once it is ready.
 
-- Run `vagrant up`. Vagrant will go out and download an image of Ubuntu Linux (14.04, Trusty Tahr), initialize the VM, and install the OS from that image onto the VM. Then, it will invoke Ansible on the VM to finish configuring everything. It may ask for your local password: this is to give Virtualbox the permissions to mount the current directory as a network share on the VM.
+- Run `vagrant up`. Vagrant will go out and download an image of Ubuntu Linux (14.04, Trusty Tahr), initialize the VM, and install the OS from that image onto the VM. Then, it will invoke Ansible on the VM to finish configuring everything (this is called "provisioning"). It may ask for your local password: this is to give Virtualbox the permissions to mount the current directory as a network share on the VM. This step may take a while.
 
 - Once all that is done, you should have a running web server. In particular:
     - The directory you're currently in on the host machine will be mounted as `/web` on the VM. This is convenient, because that's exactly where the project's source code needs to be.
@@ -37,5 +37,6 @@ Then, follow these instructions. These should work from the command line on eith
     - If you want to SSH to the VM, you can just run `vagrant ssh` (from the project directory on the host machine, of course).
     - If you want to shut down the VM, run `vagrant halt`.
     - If you have messed up the VM in any way, just start fresh: `vagrant destroy` then `vagrant up`.
+    - If anything in the server set up changes (e.g., you see an updated file in `ansible/` when you pull in changes from GitHub), you can run `vagrant provision` (or `vagrant up --provision` if your VM isn't currently running) to re-provision the VM.
     
 
