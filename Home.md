@@ -38,5 +38,10 @@ Then, follow these instructions. These should work from the command line on eith
     - If you want to shut down the VM, run `vagrant halt`.
     - If you have messed up the VM in any way, just start fresh: `vagrant destroy` then `vagrant up`.
     - If anything in the server set up changes (e.g., you see an updated file in `ansible/` when you pull in changes from GitHub), you can run `vagrant provision` (or `vagrant up --provision` if your VM isn't currently running) to re-provision the VM.
+
+- Now you will need to set up the database. Laravel offers a framework for specifying database migrations in PHP code. To perform the migration, SSH to the VM (`vagrant ssh`), switch to the `/web` directory and run `php artisan migrate`.
+    - Migrations allow us to keep revisions to the database structure in the same source repository as the code that depends on that database structure.
+    - Database migration files live in `database/migrations/` within the project directory. Existing migrations should not be edited once they have been committed. Instead, if you need to alter a table or column, write a new migration to make the needed change.
+    - `artisan` is a Laravel's command-line tool for performing common tasks like running migrations or creating barebones files to fill in.
     
 
