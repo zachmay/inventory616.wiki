@@ -24,4 +24,6 @@ But when your feature branch gets merged, it floods the project's commit history
 
 Now the bad part. If you rebase after the old record of history has been pushed up to GitHub, someone might have grabbed it. Then when you push the new record of history, the two will clash and it can be a pain to fix.
 
-So, if you want to keep your pull requests tidy, learn how to rebase. But do it before you push things up to GitHub. You could even do it right before your feature branch is about to get pulled into `master`. But never, ever, ever rebase `master`. Not worth the trouble.
+So, if you want to keep your pull requests tidy, learn how to rebase. But do it before you push things up to GitHub. You could even do it right before your feature branch is about to get merged into `master`, but realize it may cause issues with people who are using your branch but might have the old history. 
+
+Just never, ever, ever rebase `master`. Not worth the trouble.
