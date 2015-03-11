@@ -21,7 +21,8 @@ Also, don't worry if GitHub complains that it can't be merged automatically. Tha
 - If it sounds like a database problem, you might need to run the database migrations. For example, if one group determines a DB column needed to be renamed, the DB in your version of the dev environment won't see the change until the migrations are run. When you pull in the latest changes and see that a file has been added in `database/migrations/`, go ahead and run them.
 
 - If all else fails, log out of the VM, `vagrant halt`, `vagrant destroy`, delete your local repo, and start over. Be careful you don't have unpushed commits that you want to keep. But other than that, this is the "reboot" option. Don't hesitate to use it if you've really hosed your environment.
-**Don't rewrite history, unless no one will know.**
+
+### Don't rewrite history, unless no one will know.
 
 If you're shaky with git, ignore this section.
 
