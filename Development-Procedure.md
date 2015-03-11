@@ -11,3 +11,17 @@ Eventually, your hard work will pay off and your feature will be ready to integr
 The plan is for one team (probably Zach, Steve, and Paul) to coordinate the work, and this means reviewing the code and testing the changes. Code review might include recommending different algorithms, cleaner formatting, better comments, etc. The point isn't to waste people's time arguing about tabs vs. spaces (but, come on... spaces!), but to share knowledge about good practices and improve the quality of the code we deliver.
 
 Also, don't worry if GitHub complains that it can't be merged automatically. That just means that someone else's change clashes with yours, i.e., two people try to change line 16 of such-and-such file in different ways. This may require the reviewer to make a manual merge and that might necessitate some discussion. This probably won't happen too often, though.
+
+**Don't rewrite history, unless no one will know.**
+
+If you're shaky with git, ignore this section.
+
+One thing you can do with git is called "rebasing", which essentially rewrites history. This can be  good, but it can also be bad.
+
+Here's why it's good. When you develop with version control, it's a *very good idea* to commit frequently. Every sub-task you complete, commit! Then, if you mess up on the next task, you can just roll back to the last commit. Nice and easy.
+
+But when your feature branch gets merged, it floods the project's commit history with a lot tiny changes. Ideally, your feature's revisions would just show up as one big commit. You can use rebasing to make that happen, but you should only do it before you push the branch out into the world.
+
+Now the bad part. If you rebase after the old record of history has been pushed up to GitHub, someone might have grabbed it. Then when you push the new record of history, the two will clash and it can be a pain to fix.
+
+So, if you want to keep your pull requests tidy, learn how to rebase. But do it before you push things up to GitHub. You could even do it right before your feature branch is about to get pulled into `master`. But never, ever, ever rebase `master`. Not worth the trouble.
