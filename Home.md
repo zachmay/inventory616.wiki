@@ -48,4 +48,8 @@ Then, follow these instructions. These should work from the command line on eith
     - Database migration files live in `database/migrations/` within the project directory. Existing migrations should not be edited once they have been committed. Instead, if you need to alter a table or column, write a new migration to make the needed change.
     - `artisan` is a Laravel's command-line tool for performing common tasks like running migrations or creating barebones files to fill in.
 
+- You can also populate your database with some basic information by running `php artisan db:seed`. 
+    - This will wipe everything that's currently in the database, so be careful.
+    - If you want to write a test, consider adding relevant records to the seed script in `database/seeds`.
+
     
