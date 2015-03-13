@@ -28,7 +28,7 @@ Collection of inventory item types
 The collection of check-in records for the specified inventory item.
 
 - GET: Retrieve a list of representations of the entire check-in history of the specified item. Should support JSON or CSV response format.
-- POST: Create a new check-in resource for the specified option, based on the data in the request body.
+- POST: Create a new check-in resource for the specified option, based on the data in the request body (in particular, the room ID).
 
 ### `/inventory/:tag/history/:num`
 
