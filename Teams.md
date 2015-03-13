@@ -16,6 +16,7 @@ Xue Han          | Team 4 (API)              | xuehan6678
 Dawei Liu        | Team 5 (Test Engineering) | liudw9094
 Huazhe Wang      | Team 5 (Test Engineering) | huazhewang
 Xin Li           | Team 5 (Test Engineering) | lixinchengdu
+Yi Zhang         | Team 5 (Test Engineering) | zhangyimc
 James Hunsucker  | Team 6 (API)              | jdhuns2
 Sabbir           | Team 6 (API)              | akm-sabbir
 Tung Tran        | Team 6 (API)              | tttr222
