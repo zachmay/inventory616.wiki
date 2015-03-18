@@ -25,6 +25,8 @@ A third piece of software, [Ansible](http://www.ansible.com/home), which you wil
 
 Then, follow these instructions. These should work from the command line on either Linux or Mac OS X. I don't have a Windows box to test on.
 
+- Make sure your GitHub SSH keys are created. Follow [these instructions](https://help.github.com/articles/generating-ssh-keys/)
+
 - Clone this repo: `git clone git@github.com:zachmay/inventory616.git`. This creates an directory `inventory616`. Go to that directory.
 
     - You should see a file `Vagrantfile` and a directory `ansible`. `Vagrantfile` is essentially a description of the VM image we want to set up and `ansible` contains the Ansible instructions for how to set up the software and configuration of that image once it is ready.
