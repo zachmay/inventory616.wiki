@@ -1,7 +1,165 @@
 # User Stories
 
+## Login:
+A user should be able to log in to the inventory system to be able to access the various tools.
+
+* All features of the inventory system require the user to be logged in to access them.
+* A non logged in user accessing any part of the system other than the login screen will be redirected to the login screen.
+All references to “user” in subsequent stories will imply an authenticated user unless otherwise noted. 
+
+_Acceptance criteria:_ User can enter facility data. User can retrieve facility data. User can modify facility data. 
+
+## Create Facilities: 
+
+A user should be able to create and update facilities information so they can assign inventory items.
+ 
+* The user should be able to create a new ​building​record, including its​name​and
+description.​
+* The user should be able to add ​room​records to the ​building​records, each with their own ​name​and ​description.​Either the ​name​or ​description​field could be used to track teacher names.
+* The user should be able to edit the ​name a​nd ​description​fields of both ​rooms​and
+buildings​after the records have been created.
+ 
+_Acceptance criteria:_ User can enter facility data. User can retrieve facility data. User can modify facility data. 
+
+## Update Facilities:
+
+A user should be able to create and update inventory information and assign inventory items to rooms.
+ 
+* To create an ​inventory item,​the user selects an ​inventory item type​. This will display the appropriate input fields for that type:
+** All: Asset tag (a unique identifier), item name/description, serial number, funding source
+** Computer: CPU, RAM, hard disk size, OS, admin/teacher/student/institution checkboxes
+** Tablet: model, storage amount, OS, admin/teacher/student/institution checkboxes
+** Smartboard, projector, document camera: brand, model
+* The user should also be able to make an initial ​room​assignment when creating the
+inventory item​. This creates the first record in that ​item​'s ​room assignment history​.
+* When updating an existing ​item​, the ​type should not be editable. 
+    
+It would be useful to allow reassignment when editing an ​inventory item ​instead of having to go through the full room­-by­-room check­-in procedure and to have easy access to the item's assignment history. 
+
+_Acceptance criteria:_
+
+
+## Add Items:
+
+_Acceptance criteria:_
+
+## Delete Items:
+
+_Acceptance criteria:_
+
+## Scan Barcode:
+
+_Acceptance criteria:_
+
+A user should be able to scan an item's barcode to complete a "check­in" in the inventory system.  IE Add a Device
+ 
+* Selecting an ​inventory item​brings up an interface to scan the ​item'​s asset tag. If the barcode matches, a "check­in" record is added to the ​item'​s ​room assignment history​.
+* The user should be able to scan a new item that is not already assigned to a selected room.
+* User should be able navigate seamlessly to the “ADD A DEVICE” interface from the home interface.
+* User should be able to select a particular school and a particular classroom/office from the dropdown to add a device
+* If the user selects a particular school in the dropdown, the corresponding classroom/office should be available in the dropdown
+* If the user went ahead and tried to select classroom/office from the dropdown without selecting a school then appropriate message should be shown to the user, requesting to select a school before proceeding further.
+* For a selected school and classroom/office the user should be able to select in which mode of operation the user wants to add a device.
+* The user can choose the option of ‘Add Multiple Devices’ or ‘Add a Single Device’ to add a device.
+* The user should be able to navigate seamlessly to the appropriate interface for the selected mode of adding a device.
+* In the ‘Add Multiple Devices’ mode, the user should be able to scan the barcode ( a unique numerical id identifying the asset) for each of the item and after scanning each item the user should have a choice of scanning another item or not.
+* After scanning all the items the user should be able to submit the scanned bar code data to the database.
+* In the ‘Add a Single Device’ mode, the user should be able to scan the barcode ( a unique numerical id identifying the asset) for a particular item and be able to submit the scanned bar code data to the database.
+
+_Acceptance criteria:_
+
+
+## List Items:
+
+A user should be able to view a list of items in a given room in order to scan their barcodes for check­in.
+ 
+* The user should be able to select from a list of available ​buildings.​
+* Selecting a ​building​populates a list of ​rooms​within that ​building​. The user should be able to select from that list to bring up a list of ​inventory items​currently assigned to the selected room.
+
+_Acceptance criteria:_
+
+
+Search For Item:
+
+_Acceptance criteria:_
+
+## Seamless Navigation:
+The user should be able to navigate seamlessly back and forth between the interfaces. 
+ 
+_Acceptance criteria:_ User selects inventory item and scans it’s barcode. User scans barcode. 
+
+## Generate Report of Room:
+A user should be able to view a report of a single item's assignment/check­in history. 
+
+* This report should be accessible from the ​item​information edit screen or from any of the later screens that aggregate ​items​by type, room, or building.
+* The report should be accessible as a formatted screen within the inventory system, but export to an Excel­compatible format should be supported.
+* By default, the report should list the item's check­in history in reverse chronological order (most recent check­ins at the top) and include columns for building and room assignment and the ​check­in type:​initial, check­in, or re­assignment.
+* A graphical indicator should show if the item has not been checked in recently.
+ 
+_Acceptance criteria:_ User selects an inventory item and is presented with a location check­in history. 
+
+
+## Generate Report of by item type:
+
+A user should be able to view a report of inventory items aggregated by item type.
+ 
+●      This report should be accessible from the inventory system's main menu.
+●      The user should be able to select from a list of ​inventory item types​to view all items of that type.
+●      The report should be accessible as a formatted screen within the inventory system, but export to an Excel­compatible format should be supported.
+●      The report should list all items of the given type, with columns for building and room assignment, the item's details as appropriate (amount of memory for computers, etc.), and the most recent check­in date. The table should be sortable by any of the columns.
+●      A graphical indicator should show if an ​item​has not been checked in recently.
+ 
+Acceptance criteria: User selects inventory report and is presented with a report of all inventory aggregated by item type.
+ 
+
+## Import Excel Data:
+As a super admin, I want to be able to import excel files into the DB so that data can be quickly stored into the DB. 
+
+The system will be able to identify me as different from normal user.
+The system will let me choose in which school's database the files will be uploaded to.
+If any record has some important fields missing (such as serial number), the system will notify me and suggest solutions.
+After the files are successfully uploaded in the DB, the system will acknowledge this action. 
+
+_Acceptance criteria:_
+
+## Export Excel Data: 
+A user should be able to export an inventory data as of a given data in an Excel ­compatible format.
+
+ 
+* Available reports should have a UI option for exporting the data presented to an Excel ­compatible format (probably CSV).
+ 
+_Acceptance criteria:_ While viewing any report in the system, the user selects the option to export, and is presented the option to download a file containing the data in the report.
+ 
+
+## Item Details:
+ 
+A user should be able to display an item's details whenever that item is visible in the application.
+ 
+* In the tables displayed in the by­type and by­room reports, each ​item​should link to the corresponding item detail screen.
+ 
+_Acceptance criteria:_ A user selects a visible item in the application, and is presented with that item’s detailed information. 
+
+ 
+## Missing Item Notification:  
+
+As a user I want to find if any device has not been scanned for a given location and given time period.
+
+* User should be able navigate seamlessly to the “FIND A MISSING DEVICE” interface from the home interface.
+* User should be able to select a particular school and a particular classroom#/office from the dropdown to retrieve missing device information.
+* If the user selects a particular school in the dropdown, the corresponding classroom#/office should be available in the dropdown
+* If the user went ahead and tried to select classroom#/office from the dropdown without selecting a school then appropriate message should be shown to the user, requesting to select a school before proceeding further.
+* For a selected school and classroom#/office the user should be able to select the time period for which the user wants to retrieve the missing device information.
+* The default time period should be system date, which reports the all the devices that has not been scanned as of the system date.
+* The user should be able to select other time periods also to retrieve the missing device information.
+and the other options are ‘Last 1 week’, ’Last 1 month’ and ’Last 6 month’ .
+The user should be able to retrieve the missing device information for the selected filtering criteria. 
+
+_Acceptance criteria:_
+
+
 # Interface Flow
 
-![Flow Chart](https://drive.google.com/open?id=0ByeMvlBTKM3vNVRfcjhtZHdvU0E&authuser=1)
+[Flow Chart](https://drive.google.com/open?id=0ByeMvlBTKM3vNVRfcjhtZHdvU0E&authuser=1)
+
 
 # Mock Ups
