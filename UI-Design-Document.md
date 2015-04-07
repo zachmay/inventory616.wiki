@@ -1,5 +1,15 @@
 # User Stories
 
+## Generic User Interface goals.
+
+The user should be able to navigate seamlessly back and forth between the interfaces. 
+
+* Interface should operate on the principle of least surprises.
+* Interface should also be transparent to Mobile and Tablet interfaces.
+ 
+_Acceptance criteria:_ User does not have any hiccups.
+
+
 ## Login:
 A user should be able to log in to the inventory system to be able to access the various tools.
 
@@ -112,10 +122,6 @@ A user should be able to view a list of items in a given room in order to scan t
 _Acceptance criteria:_
 
 
-## Seamless Navigation:
-The user should be able to navigate seamlessly back and forth between the interfaces. 
- 
-_Acceptance criteria:_ User selects inventory item and scans it’s barcode. User scans barcode. 
 
 
 ## Generate Report of Room:
