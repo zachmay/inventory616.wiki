@@ -133,11 +133,11 @@ _Acceptance criteria:_ User selects an inventory item and is presented with a lo
 
 A user should be able to view a report of inventory items aggregated by item type.
  
-●      This report should be accessible from the inventory system's main menu.
-●      The user should be able to select from a list of ​inventory item types​to view all items of that type.
-●      The report should be accessible as a formatted screen within the inventory system, but export to an Excel­compatible format should be supported.
-●      The report should list all items of the given type, with columns for building and room assignment, the item's details as appropriate (amount of memory for computers, etc.), and the most recent check­in date. The table should be sortable by any of the columns.
-●      A graphical indicator should show if an ​item​has not been checked in recently.
+* This report should be accessible from the inventory system's main menu.
+* The user should be able to select from a list of ​inventory item types​to view all items of that type.
+* The report should be accessible as a formatted screen within the inventory system, but export to an compatible format should be supported.
+* The report should list all items of the given type, with columns for building and room assignment, the item's details as appropriate (amount of memory for computers, etc.), and the most recent check­in date. The table should be sortable by any of the columns.
+* A graphical indicator should show if an ​item​has not been checked in recently.
  
 Acceptance criteria: User selects inventory report and is presented with a report of all inventory aggregated by item type.
  
