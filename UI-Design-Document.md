@@ -4,60 +4,88 @@
 A user should be able to log in to the inventory system to be able to access the various tools.
 
 * All features of the inventory system require the user to be logged in to access them.
-* A non logged in user accessing any part of the system other than the login screen will be redirected to the login screen.
-All references to “user” in subsequent stories will imply an authenticated user unless otherwise noted. 
 
-_Acceptance criteria:_ User can enter facility data. User can retrieve facility data. User can modify facility data. 
+[All references to “user” in subsequent stories will imply an authenticated user unless otherwise noted.] 
+
+_Acceptance criteria:_ User successfully logs in to Add, Create, and Modify data. 
+
 
 ## Create Facilities: 
 
 A user should be able to create and update facilities information so they can assign inventory items.
  
-* The user should be able to create a new ​building​record, including its​name​and
-description.​
-* The user should be able to add ​room​records to the ​building​records, each with their own ​name​and ​description.​Either the ​name​or ​description​field could be used to track teacher names.
-* The user should be able to edit the ​name a​nd ​description​fields of both ​rooms​and
-buildings​after the records have been created.
+* The user should be able to create a new ​building​ record, including its​ name​ and description.​
+* The user should be able to add ​room​ records to the ​building ​records, each with their own ​name​ and ​description.​
  
 _Acceptance criteria:_ User can enter facility data. User can retrieve facility data. User can modify facility data. 
 
+
 ## Update Facilities:
 
-A user should be able to create and update inventory information and assign inventory items to rooms.
- 
-* To create an ​inventory item,​the user selects an ​inventory item type​. This will display the appropriate input fields for that type:
-** All: Asset tag (a unique identifier), item name/description, serial number, funding source
-** Computer: CPU, RAM, hard disk size, OS, admin/teacher/student/institution checkboxes
-** Tablet: model, storage amount, OS, admin/teacher/student/institution checkboxes
-** Smartboard, projector, document camera: brand, model
-* The user should also be able to make an initial ​room​assignment when creating the
-inventory item​. This creates the first record in that ​item​'s ​room assignment history​.
-* When updating an existing ​item​, the ​type should not be editable. 
-    
+* The user should be able to edit the ​name a​nd ​description​ fields of both ​rooms ​and buildings​ after the records have been created.
+
 It would be useful to allow reassignment when editing an ​inventory item ​instead of having to go through the full room­-by­-room check­-in procedure and to have easy access to the item's assignment history. 
 
-_Acceptance criteria:_
+_Acceptance criteria:_  User can change facility data.
+
+
+## Delete Facilities:
+
+* The user should be able delete a building and room record records have been created.
+
+It would be useful to allow reassignment when editing an ​inventory item ​instead of having to go through the full room­-by­-room check­-in procedure and to have easy access to the item's assignment history. 
+
+_Acceptance criteria:_  User can delete facility data.
 
 
 ## Add Items:
 
-_Acceptance criteria:_
+A user should be able to create and update inventory information and assign inventory items to rooms.
+
+* The user should be able to selects an ​inventory item type​. This will display the appropriate input fields for that type:
+** Asset tag (a unique identifier), item name/description, serial number, funding source
+** Computer: CPU, RAM, hard disk size, OS, admin/teacher/student/institution check-boxes
+** Tablet: model, storage amount, OS, admin/teacher/student/institution check-boxes
+** Smartboard, projector, document camera: brand, model
+* The user should also be able to make an initial ​room​ assignment when creating the
+inventory item​. This creates the first record in that ​item​'s ​room assignment history​.
+* When updating an existing ​item​, the ​type should not be editable. 
+
+_Acceptance criteria:_  Adding of an item to a room.
+
+
+## Update Items:
+
+A user should be able to change information regarding an item
+
+* The most significant change, is that items will probably move around, so that should probably be the easiest thing to do.
+
+_Acceptance criteria:_  Updating of an item information.
+
 
 ## Delete Items:
 
-_Acceptance criteria:_
+A user should be able to delete and  inventory information and remove inventory items from a rooms.
+
+_Acceptance criteria:_  Delete of an item
+
 
 ## Scan Barcode:
 
-_Acceptance criteria:_
+When selecting an item, a user should be able to point the device at a bar code, and retrieve items bar code number, and relevant information.
 
-A user should be able to scan an item's barcode to complete a "check­in" in the inventory system.  IE Add a Device
+_Acceptance criteria:_  Pointing device at bar code and reading bar code.
+
+
+## Shortcut Barcode Check in / Update:
+
+A user should be able to scan an item's barcode to complete a "check­-in" in the inventory system.  IE Add a Device
  
-* Selecting an ​inventory item​brings up an interface to scan the ​item'​s asset tag. If the barcode matches, a "check­in" record is added to the ​item'​s ​room assignment history​.
+* Selecting an ​inventory item​ brings up an interface to scan the ​item'​s asset tag. If the barcode matches, a "check­-in" record is added to the ​item'​s ​room assignment history​.
 * The user should be able to scan a new item that is not already assigned to a selected room.
 * User should be able navigate seamlessly to the “ADD A DEVICE” interface from the home interface.
 * User should be able to select a particular school and a particular classroom/office from the dropdown to add a device
-* If the user selects a particular school in the dropdown, the corresponding classroom/office should be available in the dropdown
+* If the user selects a particular school in the drop down, the corresponding classroom/office should be available in the drop down
 * If the user went ahead and tried to select classroom/office from the dropdown without selecting a school then appropriate message should be shown to the user, requesting to select a school before proceeding further.
 * For a selected school and classroom/office the user should be able to select in which mode of operation the user wants to add a device.
 * The user can choose the option of ‘Add Multiple Devices’ or ‘Add a Single Device’ to add a device.
@@ -69,9 +97,14 @@ A user should be able to scan an item's barcode to complete a "check­in" in the
 _Acceptance criteria:_
 
 
+## Search For Item:
+
+_Acceptance criteria:_
+
+
 ## List Items:
 
-A user should be able to view a list of items in a given room in order to scan their barcodes for check­in.
+A user should be able to view a list of items in a given room in order to scan their barcodes for check­-in.
  
 * The user should be able to select from a list of available ​buildings.​
 * Selecting a ​building​populates a list of ​rooms​within that ​building​. The user should be able to select from that list to bring up a list of ​inventory items​currently assigned to the selected room.
@@ -79,14 +112,11 @@ A user should be able to view a list of items in a given room in order to scan t
 _Acceptance criteria:_
 
 
-Search For Item:
-
-_Acceptance criteria:_
-
 ## Seamless Navigation:
 The user should be able to navigate seamlessly back and forth between the interfaces. 
  
 _Acceptance criteria:_ User selects inventory item and scans it’s barcode. User scans barcode. 
+
 
 ## Generate Report of Room:
 A user should be able to view a report of a single item's assignment/check­in history. 
@@ -125,7 +155,6 @@ _Acceptance criteria:_
 ## Export Excel Data: 
 A user should be able to export an inventory data as of a given data in an Excel ­compatible format.
 
- 
 * Available reports should have a UI option for exporting the data presented to an Excel ­compatible format (probably CSV).
  
 _Acceptance criteria:_ While viewing any report in the system, the user selects the option to export, and is presented the option to download a file containing the data in the report.
@@ -135,7 +164,7 @@ _Acceptance criteria:_ While viewing any report in the system, the user selects 
  
 A user should be able to display an item's details whenever that item is visible in the application.
  
-* In the tables displayed in the by­type and by­room reports, each ​item​should link to the corresponding item detail screen.
+* In the tables displayed in the by­ type and by ­room reports, each ​item​should link to the corresponding item detail screen.
  
 _Acceptance criteria:_ A user selects a visible item in the application, and is presented with that item’s detailed information. 
 
