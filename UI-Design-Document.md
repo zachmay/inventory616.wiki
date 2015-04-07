@@ -145,10 +145,10 @@ Acceptance criteria: User selects inventory report and is presented with a repor
 ## Import Excel Data:
 As a super admin, I want to be able to import excel files into the DB so that data can be quickly stored into the DB. 
 
-The system will be able to identify me as different from normal user.
-The system will let me choose in which school's database the files will be uploaded to.
-If any record has some important fields missing (such as serial number), the system will notify me and suggest solutions.
-After the files are successfully uploaded in the DB, the system will acknowledge this action. 
+* The system will be able to identify me as different from normal user.
+* The system will let me choose in which school's database the files will be uploaded to.
+* If any record has some important fields missing (such as serial number), the system will notify me and suggest solutions.
+* After the files are successfully uploaded in the DB, the system will acknowledge this action. 
 
 _Acceptance criteria:_
 
