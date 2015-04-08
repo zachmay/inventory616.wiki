@@ -15,7 +15,7 @@ An individual inventory item resource by *asset tag*.
 - PUT: Update the specified resource with the data included in the request body.
 - DELETE: Delete the specified resource.
 
-### `/inventory/types`
+### `/inventory-types`
 
 Collection of inventory item types
 
