@@ -27,7 +27,7 @@ A user should be able to create and update facilities information so they can as
 * The user should be able to create a new ​building​ record, including its​ name​ and description.​
 * The user should be able to add ​room​ records to the ​building ​records, each with their own ​name​ and ​description.​
  
-_Acceptance criteria:_ User can enter facility data. User can retrieve facility data. User can modify facility data. 
+_Acceptance criteria:_ User can create facility data. 
 
 
 ## Update Facilities:
@@ -36,7 +36,7 @@ _Acceptance criteria:_ User can enter facility data. User can retrieve facility 
 
 It would be useful to allow reassignment when editing an ​inventory item ​instead of having to go through the full room­-by­-room check­-in procedure and to have easy access to the item's assignment history. 
 
-_Acceptance criteria:_  User can change facility data.
+_Acceptance criteria:_  User can change and update facility data.
 
 
 ## Delete Facilities:
@@ -55,13 +55,10 @@ A user should be able to create and update inventory information and assign inve
 * The user should be able to selects an ​inventory item type​. This will display the appropriate input fields for that type:
 ** Asset tag (a unique identifier), item name/description, serial number, funding source
 ** Computer: CPU, RAM, hard disk size, OS, admin/teacher/student/institution check-boxes
-** Tablet: model, storage amount, OS, admin/teacher/student/institution check-boxes
-** Smartboard, projector, document camera: brand, model
 * The user should also be able to make an initial ​room​ assignment when creating the
-inventory item​. This creates the first record in that ​item​'s ​room assignment history​.
-* When updating an existing ​item​, the ​type should not be editable. 
+inventory item​. This creates the first record in that ​item​'s ​room assignment history. 
 
-_Acceptance criteria:_  Adding of an item to a room.
+_Acceptance criteria:_  Adding an item to the database.
 
 
 ## Update Items:
@@ -70,14 +67,14 @@ A user should be able to change information regarding an item
 
 * The most significant change, is that items will probably move around, so that should probably be the easiest thing to do.
 
-_Acceptance criteria:_  Updating of an item information.
+_Acceptance criteria:_  Updating of an item's information.
 
 
 ## Delete Items:
 
 A user should be able to delete and  inventory information and remove inventory items from a rooms.
 
-_Acceptance criteria:_  Delete of an item
+_Acceptance criteria:_  Delete an item from the database.
 
 
 ## Scan Barcode:
@@ -87,7 +84,7 @@ When selecting an item, a user should be able to point the device at a bar code,
 _Acceptance criteria:_  Pointing device at bar code and reading bar code.
 
 
-## Shortcut Barcode Check in / Update:
+### Shortcut Barcode Check in / Update:
 
 A user should be able to scan an item's barcode to complete a "check­-in" in the inventory system.  IE Add a Device
  
@@ -104,23 +101,15 @@ A user should be able to scan an item's barcode to complete a "check­-in" in th
 * After scanning all the items the user should be able to submit the scanned bar code data to the database.
 * In the ‘Add a Single Device’ mode, the user should be able to scan the barcode ( a unique numerical id identifying the asset) for a particular item and be able to submit the scanned bar code data to the database.
 
-_Acceptance criteria:_
+_Acceptance criteria:_  Device successfully reads a barcode and translates the data into the relevant forms.
 
 
 ## Search For Item:
 
-_Acceptance criteria:_
+* User should be able to search the database for a specific aspect (location or item) and return the information related to that search.
+* Data should be presented in a table format.
 
-
-## List Items:
-
-A user should be able to view a list of items in a given room in order to scan their barcodes for check­-in.
- 
-* The user should be able to select from a list of available ​buildings.​
-* Selecting a ​building​populates a list of ​rooms​within that ​building​. The user should be able to select from that list to bring up a list of ​inventory items​currently assigned to the selected room.
-
-_Acceptance criteria:_
-
+_Acceptance criteria:_ Successful search of database for rooms and items.
 
 
 
