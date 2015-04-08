@@ -120,6 +120,7 @@ A user should be able to view a report of a single item's assignment/check­in h
 * The report should be accessible as a formatted screen within the inventory system, but export to an Excel­compatible format should be supported.
 * By default, the report should list the item's check­in history in reverse chronological order (most recent check­ins at the top) and include columns for building and room assignment and the ​check­in type:​initial, check­in, or re­assignment.
 * A graphical indicator should show if the item has not been checked in recently.
+* Make sure reports conform to 'Technology Readiness Survey'.
  
 _Acceptance criteria:_ User selects an inventory item and is presented with a location check­in history. 
 
@@ -133,6 +134,7 @@ A user should be able to view a report of inventory items aggregated by item typ
 * The report should be accessible as a formatted screen within the inventory system, but export to an compatible format should be supported.
 * The report should list all items of the given type, with columns for building and room assignment, the item's details as appropriate (amount of memory for computers, etc.), and the most recent check­in date. The table should be sortable by any of the columns.
 * A graphical indicator should show if an ​item​has not been checked in recently.
+* Make sure reports conform to 'Technology Readiness Survey.
  
 Acceptance criteria: User selects inventory report and is presented with a report of all inventory aggregated by item type.
  
@@ -147,12 +149,6 @@ As a super admin, I want to be able to import excel files into the DB so that da
 
 _Acceptance criteria:_
 
-## Export Excel Data: 
-A user should be able to export an inventory data as of a given data in an Excel ­compatible format.
-
-* Available reports should have a UI option for exporting the data presented to an Excel ­compatible format (probably CSV).
- 
-_Acceptance criteria:_ While viewing any report in the system, the user selects the option to export, and is presented the option to download a file containing the data in the report.
  
 
 ## Item Details:
