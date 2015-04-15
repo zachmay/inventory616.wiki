@@ -187,11 +187,10 @@ _Acceptance criteria:_
 # Mock Ups
 (Mock Ups done with [Pencil GUI Designer](http://pencil.evolus.vn/))
 
-![Test](https://drive.google.com/open?id=0ByeMvlBTKM3vVllIczVjSnhSeGs&authuser=1)
 
-![Welcome Desktop](https://drive.google.com/open?id=0ByeMvlBTKM3vVllIczVjSnhSeGs&authuser=1)
+[Welcome Desktop](https://drive.google.com/open?id=0ByeMvlBTKM3vVllIczVjSnhSeGs&authuser=1)
 
-![Welcome Mobile](https://drive.google.com/open?id=0ByeMvlBTKM3vMjdSaG1mLTJYbmM&authuser=1)
+[Welcome Mobile](https://drive.google.com/open?id=0ByeMvlBTKM3vMjdSaG1mLTJYbmM&authuser=1)
 
 ![Select Building Desktop](https://drive.google.com/open?id=0ByeMvlBTKM3vRXRpeWo2X21ZQlE&authuser=1)
 
@@ -199,15 +198,15 @@ _Acceptance criteria:_
 
 ![Building Info Desktop](https://drive.google.com/open?id=0ByeMvlBTKM3vdlJ6V21CMnZCek0&authuser=1)
 
-![Building Info Mobile](https://drive.google.com/open?id=0ByeMvlBTKM3vR2d5SnAwcU9Oc1k&authuser=1)
+[Building Info Mobile](https://drive.google.com/open?id=0ByeMvlBTKM3vR2d5SnAwcU9Oc1k&authuser=1)
 
-![Select Room Desktop](https://drive.google.com/open?id=0ByeMvlBTKM3vT2R1OTlYV2dXcWs&authuser=1)
+[Select Room Desktop](https://drive.google.com/open?id=0ByeMvlBTKM3vT2R1OTlYV2dXcWs&authuser=1)
 
-![Select Room Mobile](https://drive.google.com/open?id=0ByeMvlBTKM3vV1dRR3NkWG1fOFE&authuser=1)
+[Select Room Mobile](https://drive.google.com/open?id=0ByeMvlBTKM3vV1dRR3NkWG1fOFE&authuser=1)
 
-![Room Info Desktop](https://drive.google.com/open?id=0ByeMvlBTKM3va2dfUkhiMGMwQlk&authuser=1)
+[Room Info Desktop](https://drive.google.com/open?id=0ByeMvlBTKM3va2dfUkhiMGMwQlk&authuser=1)
 
-![Room Info Mobile](https://drive.google.com/open?id=0ByeMvlBTKM3vTk9jcTFrekRWanM&authuser=1)
+[Room Info Mobile](https://drive.google.com/open?id=0ByeMvlBTKM3vTk9jcTFrekRWanM&authuser=1)
 
 
 
