@@ -208,6 +208,8 @@ _Acceptance criteria:_
 
 [Room Info Mobile](https://drive.google.com/open?id=0ByeMvlBTKM3vTk9jcTFrekRWanM&authuser=1)
 
+[Search Desktop](https://drive.google.com/open?id=0ByeMvlBTKM3vUThIU3U4YXQydHM&authuser=1)
+[Search Mobile](https://drive.google.com/open?id=0ByeMvlBTKM3vREQxQnZMRENBS00&authuser=1)
 
 
 
