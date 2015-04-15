@@ -192,11 +192,11 @@ _Acceptance criteria:_
 
 [Welcome Mobile](https://drive.google.com/open?id=0ByeMvlBTKM3vMjdSaG1mLTJYbmM&authuser=1)
 
-![Select Building Desktop](https://drive.google.com/open?id=0ByeMvlBTKM3vRXRpeWo2X21ZQlE&authuser=1)
+[Select Building Desktop](https://drive.google.com/open?id=0ByeMvlBTKM3vRXRpeWo2X21ZQlE&authuser=1)
 
-![Select Building Mobile](https://drive.google.com/open?id=0ByeMvlBTKM3vekNHM1l3VmtQdUk&authuser=1)
+[Select Building Mobile](https://drive.google.com/open?id=0ByeMvlBTKM3vekNHM1l3VmtQdUk&authuser=1)
 
-![Building Info Desktop](https://drive.google.com/open?id=0ByeMvlBTKM3vdlJ6V21CMnZCek0&authuser=1)
+[Building Info Desktop](https://drive.google.com/open?id=0ByeMvlBTKM3vdlJ6V21CMnZCek0&authuser=1)
 
 [Building Info Mobile](https://drive.google.com/open?id=0ByeMvlBTKM3vR2d5SnAwcU9Oc1k&authuser=1)
 
