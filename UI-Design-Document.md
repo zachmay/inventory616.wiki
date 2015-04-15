@@ -187,6 +187,8 @@ _Acceptance criteria:_
 # Mock Ups
 (Mock Ups done with [Pencil GUI Designer](http://pencil.evolus.vn/))
 
+![Test](https://drive.google.com/open?id=0ByeMvlBTKM3vVllIczVjSnhSeGs&authuser=1)
+
 ![Welcome Desktop](https://drive.google.com/open?id=0ByeMvlBTKM3vVllIczVjSnhSeGs&authuser=1)
 
 ![Welcome Mobile](https://drive.google.com/open?id=0ByeMvlBTKM3vMjdSaG1mLTJYbmM&authuser=1)
