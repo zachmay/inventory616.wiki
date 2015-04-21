@@ -95,11 +95,7 @@ A user should be able to scan an item's barcode to complete a "check­-in" in th
 * User should be able navigate seamlessly to the “ADD A DEVICE” interface from the home interface.
 * User should be able to select a particular school and a particular classroom/office from the dropdown to add a device
 * If the user selects a particular school in the drop down, the corresponding classroom/office should be available in the drop down
-* If the user went ahead and tried to select classroom/office from the dropdown without selecting a school then appropriate message should be shown to the user, requesting to select a school before proceeding further.
-* For a selected school and classroom/office the user should be able to select in which mode of operation the user wants to add a device.
-* The user can choose the option of ‘Add Multiple Devices’ or ‘Add a Single Device’ to add a device.
-* The user should be able to navigate seamlessly to the appropriate interface for the selected mode of adding a device.
-* In the ‘Add Multiple Devices’ mode, the user should be able to scan the barcode ( a unique numerical id identifying the asset) for each of the item and after scanning each item the user should have a choice of scanning another item or not.
+* If the user went ahead and tried to select classroom/office from the drop down without selecting a school then appropriate message should be shown to the user, requesting to select a school before proceeding further.
 * After scanning all the items the user should be able to submit the scanned bar code data to the database.
 * In the ‘Add a Single Device’ mode, the user should be able to scan the barcode ( a unique numerical id identifying the asset) for a particular item and be able to submit the scanned bar code data to the database.
 
