@@ -208,14 +208,33 @@ _Acceptance criteria:_
 
 [Room Info Mobile](https://drive.google.com/open?id=0ByeMvlBTKM3vTk9jcTFrekRWanM&authuser=1)
 
+[Check-In Desktop](https://drive.google.com/open?id=0ByeMvlBTKM3vS1FWVUpDd2lsZnc&authuser=1)
+
+[Check-In Mobile](https://drive.google.com/open?id=0ByeMvlBTKM3vOEZDY2c5U3ZfSlU&authuser=1)
+
+[Scan Desktop](https://drive.google.com/open?id=0ByeMvlBTKM3vNU82aWtsOG9KNlU&authuser=1)
+
+[Scan Mobile](https://drive.google.com/open?id=0ByeMvlBTKM3vYVVzdFVDN0xkZVk&authuser=1)
+
 [Search Desktop](https://drive.google.com/open?id=0ByeMvlBTKM3vUThIU3U4YXQydHM&authuser=1)
+
 [Search Mobile](https://drive.google.com/open?id=0ByeMvlBTKM3vREQxQnZMRENBS00&authuser=1)
 
+[Item Info Desktop](https://drive.google.com/open?id=0ByeMvlBTKM3va3YtU2diZkdTeGM&authuser=1)
 
+[Item Info Mobile](https://drive.google.com/open?id=0ByeMvlBTKM3vcUktM2dDbnk2bXM&authuser=1)
 
+[Report Item History Desktop](https://drive.google.com/open?id=0ByeMvlBTKM3vc3U2ZmY1RFJIZEE&authuser=1)
 
+[Report Item History Mobile](https://drive.google.com/open?id=0ByeMvlBTKM3vZHFzdGR1aDhjRkU&authuser=1)
 
+[Report Item History by Type Desktop](https://drive.google.com/open?id=0ByeMvlBTKM3vc3U2ZmY1RFJIZEE&authuser=1)
 
+[Report Item History by Type Mobile](https://drive.google.com/open?id=0ByeMvlBTKM3vUnZmTGFzeXNxMjA&authuser=1)
+
+[Report Item Reconciliation Desktop](https://drive.google.com/open?id=0ByeMvlBTKM3vMFUyOEQ1Z1MybkU&authuser=1)
+
+[Report Item Reconciliation Mobile](https://drive.google.com/open?id=0ByeMvlBTKM3vTFc2ZGhIRVNDaFE&authuser=1)
 
 
 Code Done with [BootStrap](http://getbootstrap.com/)
