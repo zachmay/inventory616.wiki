@@ -1,4 +1,4 @@
-(Based on Original [Team 7 Design Doc](https://docs.google.com/document/d/17LdthtmzmdrGW1asYWCBkHTMn2I0r00SqIjjt1Tk2cE/edit))
+(Based on Original All the Team Design with focus on [Team 7 Design Doc](https://docs.google.com/document/d/17LdthtmzmdrGW1asYWCBkHTMn2I0r00SqIjjt1Tk2cE/edit))
 
 # User Stories
 
