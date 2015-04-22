@@ -8,14 +8,14 @@ Backbone is a JavaScript application framework that is intended to allow MVC dev
 ## Brackets
 Client application IDE chosen for client application development.  The reason for this choice was to enable rapid prototyping in realtime deployment environment.  Brackets has a feature that deploys HTML, JavaScript, and CSS files directly to a browser for rendering, with updates to the files sent live to the browser.  In this way, the hope was to shorten the learning curve for Backbone.js.
 # Significant efforts
-Learning JavaScript as quickly as possible.
-Getting the PhoneGap deployment environment installed and working.
-Getting the barcode reader PhoneGap sample application working.
-Working through the Backbone.js ToDo sample application.  http://todomvc.com/examples/backbone/
-Getting the Backbone.js cascading select box example working.  http://blog.shinetech.com/2011/07/25/cascading-select-boxes-with-backbone-js/
-Integrating cascading select box example with Parse.com API.
-Integrating Parse.com application with barcode reader.
-Peer programming exercise with Team 3 getting their Backbone.js inventory display application working.
+* Learning JavaScript as quickly as possible.
+* Getting the PhoneGap deployment environment installed and working.
+* Getting the barcode reader PhoneGap sample application working.
+* Working through the Backbone.js ToDo sample application.  http://todomvc.com/examples/backbone/
+* Getting the Backbone.js cascading select box example working.  http://blog.shinetech.com/2011/07/25/cascading-select-boxes-with-backbone-js/
+* Integrating cascading select box example with Parse.com API.
+* Integrating Parse.com application with barcode reader.
+* Peer programming exercise with Team 3 getting their Backbone.js inventory display application working.
 # Timeline
 Presented in syllabus week order
 ## Week 9
