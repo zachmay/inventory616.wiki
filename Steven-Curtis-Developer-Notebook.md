@@ -2,14 +2,17 @@
 ## PhoneGap
 This technology was chosen to allow the flexibility of deploying a client implemented in HTML5 as either a web page or as a native phone application.
 ## JavaScript
-Client side scripting language used for application development.  The ideas for this technology included the 
+Client side scripting language used for application development.
 ## Backbone.js
-Went through the tutorial here to get an understanding of the basic elements of the framework.
+Backbone is a JavaScript application framework that is intended to allow MVC development using HTML and CSS as a user interface library.  JavaScript is a flexible programming environment but lacks a significant amount of built in structure.  It is only a language.  Backbone provides a base from which to define data models, their views, and controllers that coordinate their interaction.
 ## Brackets
-Client application IDE chosen for client application development.  The reason for this choice was 
+Client application IDE chosen for client application development.  The reason for this choice was to enable rapid prototyping in realtime deployment environment.  Brackets has a feature that deploys HTML, JavaScript, and CSS files directly to a browser for rendering, with updates to the files sent live to the browser.  In this way, the hope was to shorten the learning curve for Backbone.js.
 # Significant efforts
-Getting the barcode reader PhoneGap application working.
-Getting the cascading select box example working.
+Learning JavaScript as quickly as possible.
+Getting the PhoneGap deployment environment installed and working.
+Getting the barcode reader PhoneGap sample application working.
+Working through the Backbone.js ToDo sample application.  http://todomvc.com/examples/backbone/
+Getting the Backbone.js cascading select box example working.  http://blog.shinetech.com/2011/07/25/cascading-select-boxes-with-backbone-js/
 Integrating cascading select box example with Parse.com API.
 Integrating Parse.com application with barcode reader.
 Peer programming exercise with Team 3 getting their Backbone.js inventory display application working.
