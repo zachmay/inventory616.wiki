@@ -26,9 +26,9 @@ Started the investigation into getting Backbone.js applications deployed to an A
 Email conversation with Zach getting the development environment up and running.  The exercise was productive in that it flushed out some material that needed to be added to the Github documentation.  Being new to the technologies in use helped add some details that other classmates would need in order to get their environments up and running.
 ### Tuesday, March 10th: Team meeting (2 hours)
 Met with team
-## Week 10
+## Week 10 (8 hours)
 Worked on getting the sample PhoneGap barcode reader sample application operational.  The documentation for using PhoneGap plugins directly is hard to find.
-## Week 11
+## Week 11 (16 hours)
 In an effort to understand Javascript and Backbone.js better, modified the cascading list box example to use Parse.com data objects and integrated the HTML5 application with the sample PhoneGap bar code reading application.  Deployed the whole thing to an Android device, but application was not working properly.
 ### Tuesday, March 24: Team meeting (2 hours)
 Met with Paul
