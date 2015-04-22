@@ -1,3 +1,7 @@
+**03/03 (2 hours):**
+
+    Team Meeting: Demo of barcode scanner in HID-mode 
+
 **03/01 (1+ hour):**
     What is REST? http://www.restapitutorial.com/lessons/whatisrest.html
     Laravel docs: http://laravel.com/docs/5.0
