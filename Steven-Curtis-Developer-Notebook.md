@@ -16,6 +16,7 @@ Client application IDE chosen for client application development.  The reason fo
 * Integrating cascading select box example with Parse.com API.
 * Integrating Parse.com application with barcode reader.
 * Peer programming exercise with Team 3 getting their Backbone.js inventory display application working.
+
 # Timeline
 Presented in syllabus week order
 ## Week 9
