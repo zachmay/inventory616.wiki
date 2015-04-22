@@ -13,3 +13,28 @@ Getting the cascading select box example working.
 Integrating cascading select box example with Parse.com API.
 Integrating Parse.com application with barcode reader.
 Peer programming exercise with Team 3 getting their Backbone.js inventory display application working.
+# Timeline
+## Week 1
+## Week 2
+## Week 3
+## Week 4
+## Week 5
+## Week 6
+## Week 7
+## Week 8
+## Week 9
+### Monday, March 9th: Environment setup (3 hours)
+Email conversation with Zach getting the development environment up and running.  The exercise was productive in that it flushed out some material that needed to be added to the Github documentation.  Being new to the technologies in use helped add some details that other classmates would need in order to get their environments up and running.
+### Tuesday, March 10th: Team meeting (2 hours)
+Met with team
+## Week 10
+## Week 11
+## Week 12
+### Thursday, April 2nd: Team meeting (2 hours)
+Met with team to perform code reviews on github submissions.  Review was difficult due to unfamiliarity with PHP/Larevel, but made some useful contributions that Zach added, and learned a lot.
+## Week 13
+## Week 14
+## Week 15
+### Monday, April 20th: Team meeting (3 hrs)
+Met with team to finalize Phase II project content and presentation content.
+## Week 16
